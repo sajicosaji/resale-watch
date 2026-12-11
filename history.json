@@ -226,6 +226,22 @@
    "deadline": "2026-12-07",
    "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
    "reminded": false
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "【明日発売】くじ 一番くじ 金色のガッシュ!! 12/12発売、ラストワン=バオウ・ザケルガ30cm",
+   "price": "1回900円→相場未確認",
+   "release_date": "2026-12-12",
+   "url": "https://www.famitsu.com/article/202608/83633",
+   "reminded": true
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "【その他ジャンル・仕込み】ちいかわぽけっと公式グッズ第5弾 12/19発売予定",
+   "price": "相場未確認",
+   "release_date": "2026-12-19",
+   "url": "https://premium.gamepedia.jp/hobby/genres/114/calendar?d=2026-12",
+   "reminded": false
   }
  ]
 }
