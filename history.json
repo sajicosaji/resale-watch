@@ -273,6 +273,30 @@
    "price": "定価9300→相場未確認",
    "release_date": "2026-12-18",
    "reminded": false
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "【仕込み】ワンピ EB-06 EAST BLUE BOX 2027/1/30発売説",
+   "price": "定価約5760→相場未確定(EB-05買取12000参考)",
+   "release_date": "2027-01-30",
+   "url": "https://samuraiswordtokyo.com/zh-hans/blogs/news/japanese-tcg-release-calendar-january-2027",
+   "reminded": false
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "【くじ】一番くじ ワンピース IMPACT LOG 2027/1/9発売／ガンダムSEED 1/16",
+   "price": "790円→相場未確認",
+   "release_date": "2027-01-09",
+   "url": "https://dengekionline.com/article/202612/96144",
+   "reminded": false
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "【ちいかわ】セブン×ちいかわ 予約限定マグカップ 申込12/18まで",
+   "price": "相場未確認",
+   "deadline": "2026-12-18",
+   "url": "https://limo.media/articles/-/148163?page=1",
+   "reminded": false
   }
  ]
 }
