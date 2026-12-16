@@ -297,6 +297,45 @@
    "deadline": "2026-12-18",
    "url": "https://limo.media/articles/-/148163?page=1",
    "reminded": false
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "【明日発売】TOHO アベンジャーズ ポップコーンボックス 12/17・にじさんじボンドロ 12/17",
+   "price": "定価9300→相場未確認",
+   "release_date": "2026-12-17",
+   "url": "https://www.cinematoday.jp/page/A0009870",
+   "reminded": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "【ワンピ・締切】プレミアムバンダイ 世界最強の戦士 抽選 12/16 23時",
+   "price": "相場未確認",
+   "deadline": "2026-12-16",
+   "url": "https://www.inside-games.jp/article/2026/12/12/192571.html",
+   "reminded": false
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "[警戒済]ワンピ OP-18神の支配BOX 海外小売中央値16999→6949(12/10)",
+   "price": "定価5760→参考6949",
+   "release_date": "2026-11-21",
+   "url": "https://samuraiswordtokyo.com/zh-hans/tcg-index/cards/one-piece-card-game-booster-pack-dominance-of-god-box-a35122",
+   "reminded": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "[警戒済]ポケ 30th FUTURISTIC BOX 買取63000→40000(12/2)",
+   "price": "定価27500→買取40000",
+   "url": "https://snkrdunk.com/articles/33089/",
+   "reminded": true
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "【くじ・仕込み】一番くじ ガンダムSEED FREEDOM 2027/1/16 ラストワン=ラクスMASTERLISE",
+   "price": "1回800円→相場未確認",
+   "release_date": "2027-01-16",
+   "url": "https://premium.gamepedia.jp/hobby/?p=309411",
+   "reminded": false
   }
  ]
 }
