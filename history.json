@@ -272,7 +272,7 @@
    "topic": "【映画館】TOHOシネマズ デューン砂の惑星PART3 IMAXフィルムプロジェクター ポップコーンボックス 12/18数量限定",
    "price": "定価9300→相場未確認",
    "release_date": "2026-12-18",
-   "reminded": false
+   "reminded": true
   },
   {
    "date": "2026-12-15",
@@ -335,6 +335,22 @@
    "price": "1回800円→相場未確認",
    "release_date": "2027-01-16",
    "url": "https://premium.gamepedia.jp/hobby/?p=309411",
+   "reminded": false
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "【明日発売】TOHO デューンPART3 IMAXプロジェクター ポップコーンボックス 12/18",
+   "price": "定価9300→相場未確認",
+   "release_date": "2026-12-18",
+   "url": "https://hypebeast.com/2026/12/dune-part-three-imax-popcorn-bucket-release-info",
+   "reminded": true
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "【続報】ポケセン30周年抽選 当選発表12/17・注文〆12/22 16:59／TOHOアベンジャーズ ポップコーンボックス 12/19以降一般購入・EC12/21",
+   "price": "FUTURISTIC BOX 定価27500→買取40000",
+   "deadline": "2026-12-22",
+   "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
    "reminded": false
   }
  ]
