@@ -1,357 +1,365 @@
 {
- "items": [
-  {
-   "date": "2026-09-13",
-   "topic": "ワンピ OP-18神の支配 発売日11/22・価格確定(仕込み候補)",
-   "price": "1パック240円/1BOX5760円→相場未確定(参考値なし)",
-   "release_date": "2026-11-22",
-   "reminded": false,
-   "url": "https://tier-one-onepiece.jp/blog/op18-card-list/"
-  },
-  {
-   "date": "2026-09-18",
-   "topic": "ワンピ OP-18神の支配BOX ファミマオンライン抽選(仕込み候補)",
-   "price": "1BOX5760円→相場未確定(11/22発売前、過去OP-17等BOX予約権は定価の3-4倍実績)",
-   "release_date": "2026-11-22",
-   "url": "https://convenicheck.com/news/news_famima/136387/",
-   "deadline": "2026-09-21"
-  },
-  {
-   "date": "2026-09-19",
-   "topic": "【続報・締切間近】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切)。※発売日は公式流通情報で11/21(土)説あり、既報11/22とは1日ずれあるため要確認",
-   "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
-   "release_date": "2026-11-21",
-   "url": "https://convenicheck.com/news/news_famima/136387/",
-   "deadline": "2026-09-21",
-   "reminded": true
-  },
-  {
-   "date": "2026-09-20",
-   "topic": "【続報・明日締切】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切、要メルマガ会員登録)",
-   "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
-   "release_date": "2026-11-21",
-   "url": "https://convenicheck.com/news/news_famima/136387/",
-   "deadline": "2026-09-21",
-   "reminded": true
-  },
-  {
-   "date": "2026-09-21",
-   "topic": "【続報・本日最終締切】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切、要メルマガ会員登録、受取11/28〜)",
-   "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
-   "release_date": "2026-11-21",
-   "url": "https://convenicheck.com/news/news_famima/136387/",
-   "deadline": "2026-09-21",
-   "reminded": true
-  },
-  {
-   "date": "2026-09-21",
-   "topic": "【その他ジャンル・仕込み候補】一番くじ ワンピース～あにまる大集合！～ 11/14発売",
-   "price": "1回750円→相場未確定(A賞チョッパーのマルチスタンド、参考値なし)",
-   "release_date": "2026-11-14",
-   "reminded": false,
-   "url": "https://1kuji.com/products/onep105"
-  },
-  {
-   "date": "2026-09-22",
-   "topic": "ワンピ OP-18神の支配BOX Amazon招待リクエスト抽選(常時受付)",
-   "price": "5782円→相場未確定(11/21発売前、前弾OP-17は予約権が定価の3-4倍で取引された実績あり)",
-   "release_date": "2026-11-21",
-   "url": "https://www.inside-games.jp/article/2026/09/17/187890.html",
-   "reminded": true
-  },
-  {
-   "date": "2026-09-29",
-   "topic": "【その他ジャンル・仕込み候補】一番くじ hololive FLOW GLOW 11/13発売。hololive DEV_IS所属5人組VTuberグループ、描き下ろしメッセージ入りアクリルビジュアルボード等封入",
-   "price": "1回790円→相場未確定(発売前、参考値なし)",
-   "release_date": "2026-11-13",
-   "reminded": true,
-   "url": "https://1kuji.com/products/hololive-flowglow"
-  },
-  {
-   "date": "2026-11-05",
-   "topic": "ポケ ハドウシーカー(MEGA拡張パック、11/27発売) BOX抽選。ポケモンセンターオンライン追加抽選11/6 16:00-11/10 16:59、ファミマオンライン11/9、TSUTAYA等11/8、ドンキ・三洋堂11/15",
-   "price": "定価6000→発売直後の買取予想10000-12000(弱気8000/強気16000、発売前の参考値)",
-   "release_date": "2026-11-27",
-   "url": "https://cardchusen.com/pokeka/hadou-seeker",
-   "deadline": "2026-11-15",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-05",
-   "topic": "ワンピ EB-05 ヒロインズエディション2 BOX 発売後相場(10/31発売)。バンダイカードショップ等18件の抽選が受付中",
-   "price": "定価5760→買取12000-14000(11/4時点、最高14000はシュリンク付き)",
-   "release_date": "2026-10-31",
-   "url": "https://pokeso.jp/tcg/onepiece/eb-05"
-  },
-  {
-   "date": "2026-11-05",
-   "topic": "【締切間近】ワンピ OP-18神の支配 BOX抽選(ゲオ11/5 17:59、TSUTAYAトレカ府中駅前11/5 21:00、ホビーステーション各店11/5 23:59、JUMP SHOP各店11/7 23:59、店頭抽選は11/8まで)。発売日は11/21説と11/22説あり",
-   "price": "定価5760→相場未確定(直近EB-05は買取12000前後で約2倍、OP-17は買取9925で約1.7倍、利益4000-6000見込みの参考値)",
-   "release_date": "2026-11-21",
-   "url": "https://cardchusen.com/onepiece/op18-kami-no-shihai",
-   "deadline": "2026-11-08",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-05",
-   "topic": "[警戒済]ポケ 30th CELEBRATION カードセット(9種) 買取相場大幅下落",
-   "price": "発売日買取21000(定価10800)→11/4買取14000(-33%、最安11/2の13800)",
-   "release_date": "2026-10-16",
-   "url": "https://kaitori-homura.com/column/2026/10/26/pokemon-30th-celebration-card-set-buyback-price/"
-  },
-  {
-   "date": "2026-11-05",
-   "topic": "[警戒済]ロルカナ 大いなるアズライト 定価割れ。以前記録の発売日2026/10/31は誤りで実際は2025/10/31",
-   "price": "定価5280→買取2500前後/相場約4800(時期にずれあり)",
-   "url": "https://price-base.com/useful/azuritesea-box-market"
-  },
-  {
-   "date": "2026-11-07",
-   "topic": "【続報・本日締切】ワンピ OP-18 BOX抽選 JUMP SHOP各店11/7 23:59、店頭11/8まで／ポケ ハドウシーカー ポケセン追加抽選11/10 16:59",
-   "price": "OP-18定価5760→EB-05買取中央値11000(約1.9倍)参考値",
-   "release_date": "2026-11-21",
-   "url": "https://cardchusen.com/onepiece/op18-kami-no-shihai",
-   "deadline": "2026-11-10",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-12",
-   "topic": "【続報】ポケ ハドウシーカー ポケセン追加抽選 結果11/17、注文〆11/24",
-   "price": "定価6000→発売直後の買取予想10000-12000(参考値)",
-   "release_date": "2026-11-27",
-   "url": "https://www.pokemoncenter-online.com/9900000008482.html",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-12",
-   "topic": "【その他ジャンル・続報】一番くじ ワンピース〜あにまる大集合！〜 11/14発売、ラストワン賞=カルーのビッグぬいぐるみ",
-   "price": "1回750円→相場未確定(発売前)",
-   "release_date": "2026-11-14",
-   "url": "https://1kuji.com/products/onep105",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-20",
-   "topic": "【明日発売】ワンピ OP-18神の支配BOX 11/21発売(11/22・11/28表記も混在)",
-   "price": "定価5760→EB-05買取約12000(2倍)参考値",
-   "release_date": "2026-11-21",
-   "url": "https://gamewith.jp/gaming-pc/587442",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-20",
-   "topic": "【続報】ポケ ハドウシーカー ポケセン追加抽選当選者 注文〆11/24 16:59",
-   "price": "定価6000→発売直後買取予想10000-12000(参考値)",
-   "release_date": "2026-11-27",
-   "url": "https://www.pokemoncenter-online.com/9900000008482.html",
-   "deadline": "2026-11-24",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-24",
-   "topic": "【続報・本日締切】ポケ ハドウシーカー ポケセン追加抽選当選者 注文〆11/24 16:59",
-   "price": "定価6000→発売直後買取予想10000-12000(参考値)",
-   "release_date": "2026-11-27",
-   "url": "https://www.pokemoncenter-online.com/9900000008482.html",
-   "deadline": "2026-11-24",
-   "reminded": true
-  },
-  {
-   "date": "2026-11-25",
-   "topic": "【その他ジャンル】ゴジラ-0.0 ゴジラ体組織片(ゴジラ博 大阪11/26〜12/9、東京は品切れ)",
-   "price": "定価4400→フリマ8600-22222(18000成約例)",
-   "release_date": "2026-11-26",
-   "url": "https://eplus.jp/gozilla_minus/",
-   "reminded": false
-  },
-  {
-   "date": "2026-11-25",
-   "topic": "【仕込み】ポケ 30th CELEBRATION系 ポケセン12月頃追加抽選予定(日程未定)",
-   "price": "定価10800→買取14000(11/4時点)",
-   "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
-   "reminded": false
-  },
-  {
-   "date": "2026-11-26",
-   "topic": "【明日発売】ポケ ハドウシーカー(MEGA拡張パック)BOX 11/27発売",
-   "price": "定価6000→発売直後買取予想10000-12000(参考値)",
-   "release_date": "2026-11-27",
-   "url": "https://www.pokemoncenter-online.com/9900000008482.html",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "【締切間近】ポケ ポケセンオンライン 30周年記念商品の抽選販売(12/1〜12/7)",
-   "price": "30th CELEBRATIONカードセット 定価10800→買取14000(11/4時点)",
-   "deadline": "2026-12-07",
-   "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "[警戒済]ポケ ハドウシーカーBOX 発売日買取6500-7500(予想10000-12000から下振れ)",
-   "price": "定価6000→買取6500-7500",
-   "release_date": "2026-11-27",
-   "url": "https://premium.gamepedia.jp/hobby/?p=304914",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "【その他ジャンル・続報】ゴジラ-0.0 体組織片 大阪会場12/9まで",
-   "price": "定価4400→フリマ8600-22222(18000成約例)",
-   "deadline": "2026-12-09",
-   "url": "https://toy-people.com/jp/?p=116287",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-05",
-   "topic": "【その他ジャンル・仕込み】ボンボンドロップシール 公式ファンブック パーフェクトBOOK2(12/14発売、付録非売品シール)／ディズニー・サンリオ ミニ8枚セット12/5発売",
-   "price": "ファンブック定価2200、ミニ8枚セット定価4400→相場未確認(発売前後)",
-   "release_date": "2026-12-14",
-   "url": "https://premium.gamepedia.jp/hobby/?p=266224",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-06",
-   "topic": "【続報・明日締切】ポケ ポケセン30周年記念商品抽選(12/7まで)。FUTURISTIC BOX買取40000円〜(63000→-37%)",
-   "price": "30th FUTURISTIC BOX 買取40000(12/2)、カードセット定価10800→14000",
-   "deadline": "2026-12-07",
-   "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-07",
-   "topic": "【続報・本日締切】ポケ ポケセン30周年記念商品抽選(12/7まで) FUTURISTIC BOX定価27500→買取40000(12/2)",
-   "price": "定価27500→買取40000(12/2、10月中旬63000から-37%)",
-   "deadline": "2026-12-07",
-   "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-11",
-   "topic": "【明日発売】くじ 一番くじ 金色のガッシュ!! 12/12発売、ラストワン=バオウ・ザケルガ30cm",
-   "price": "1回900円→相場未確認",
-   "release_date": "2026-12-12",
-   "url": "https://www.famitsu.com/article/202608/83633",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-11",
-   "topic": "【その他ジャンル・仕込み】ちいかわぽけっと公式グッズ第5弾 12/19発売予定",
-   "price": "相場未確認",
-   "release_date": "2026-12-19",
-   "url": "https://premium.gamepedia.jp/hobby/genres/114/calendar?d=2026-12",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-13",
-   "topic": "【映画館】TOHOシネマズ アベンジャーズ/ドゥームズデイ ポップコーンボックス 12/17発売(数量限定)",
-   "price": "定価9300→相場未確認",
-   "release_date": "2026-12-17",
-   "url": "https://www.cinematoday.jp/page/A0009870",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-13",
-   "topic": "【ボンドロ】にじさんじ ボンボンドロップシール 全4種 12/17オンライン・12/18店頭",
-   "price": "相場未確認",
-   "release_date": "2026-12-17",
-   "url": "https://premium.gamepedia.jp/hobby/archives/313710",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-13",
-   "topic": "【くじ】一番くじ トイ・ストーリー 12/19・新テニスの王子様 12/24・エヴァ破 12月発売",
-   "price": "781/800/790円→相場未確認",
-   "release_date": "2026-12-19",
-   "url": "https://www.toy-people.com/jp/?p=115989",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-14",
-   "topic": "【映画館】TOHOシネマズ デューン砂の惑星PART3 IMAXフィルムプロジェクター ポップコーンボックス 12/18数量限定",
-   "price": "定価9300→相場未確認",
-   "release_date": "2026-12-18",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "【仕込み】ワンピ EB-06 EAST BLUE BOX 2027/1/30発売説",
-   "price": "定価約5760→相場未確定(EB-05買取12000参考)",
-   "release_date": "2027-01-30",
-   "url": "https://samuraiswordtokyo.com/zh-hans/blogs/news/japanese-tcg-release-calendar-january-2027",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "【くじ】一番くじ ワンピース IMPACT LOG 2027/1/9発売／ガンダムSEED 1/16",
-   "price": "790円→相場未確認",
-   "release_date": "2027-01-09",
-   "url": "https://dengekionline.com/article/202612/96144",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "【ちいかわ】セブン×ちいかわ 予約限定マグカップ 申込12/18まで",
-   "price": "相場未確認",
-   "deadline": "2026-12-18",
-   "url": "https://limo.media/articles/-/148163?page=1",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "【明日発売】TOHO アベンジャーズ ポップコーンボックス 12/17・にじさんじボンドロ 12/17",
-   "price": "定価9300→相場未確認",
-   "release_date": "2026-12-17",
-   "url": "https://www.cinematoday.jp/page/A0009870",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "【ワンピ・締切】プレミアムバンダイ 世界最強の戦士 抽選 12/16 23時",
-   "price": "相場未確認",
-   "deadline": "2026-12-16",
-   "url": "https://www.inside-games.jp/article/2026/12/12/192571.html",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "[警戒済]ワンピ OP-18神の支配BOX 海外小売中央値16999→6949(12/10)",
-   "price": "定価5760→参考6949",
-   "release_date": "2026-11-21",
-   "url": "https://samuraiswordtokyo.com/zh-hans/tcg-index/cards/one-piece-card-game-booster-pack-dominance-of-god-box-a35122",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "[警戒済]ポケ 30th FUTURISTIC BOX 買取63000→40000(12/2)",
-   "price": "定価27500→買取40000",
-   "url": "https://snkrdunk.com/articles/33089/",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "【くじ・仕込み】一番くじ ガンダムSEED FREEDOM 2027/1/16 ラストワン=ラクスMASTERLISE",
-   "price": "1回800円→相場未確認",
-   "release_date": "2027-01-16",
-   "url": "https://premium.gamepedia.jp/hobby/?p=309411",
-   "reminded": false
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "【明日発売】TOHO デューンPART3 IMAXプロジェクター ポップコーンボックス 12/18",
-   "price": "定価9300→相場未確認",
-   "release_date": "2026-12-18",
-   "url": "https://hypebeast.com/2026/12/dune-part-three-imax-popcorn-bucket-release-info",
-   "reminded": true
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "【続報】ポケセン30周年抽選 当選発表12/17・注文〆12/22 16:59／TOHOアベンジャーズ ポップコーンボックス 12/19以降一般購入・EC12/21",
-   "price": "FUTURISTIC BOX 定価27500→買取40000",
-   "deadline": "2026-12-22",
-   "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "reminded": false
-  }
- ]
+  "items": [
+    {
+      "date": "2026-09-13",
+      "topic": "ワンピ OP-18神の支配 発売日11/22・価格確定(仕込み候補)",
+      "price": "1パック240円/1BOX5760円→相場未確定(参考値なし)",
+      "release_date": "2026-11-22",
+      "reminded": false,
+      "url": "https://tier-one-onepiece.jp/blog/op18-card-list/"
+    },
+    {
+      "date": "2026-09-18",
+      "topic": "ワンピ OP-18神の支配BOX ファミマオンライン抽選(仕込み候補)",
+      "price": "1BOX5760円→相場未確定(11/22発売前、過去OP-17等BOX予約権は定価の3-4倍実績)",
+      "release_date": "2026-11-22",
+      "url": "https://convenicheck.com/news/news_famima/136387/",
+      "deadline": "2026-09-21"
+    },
+    {
+      "date": "2026-09-19",
+      "topic": "【続報・締切間近】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切)。※発売日は公式流通情報で11/21(土)説あり、既報11/22とは1日ずれあるため要確認",
+      "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
+      "release_date": "2026-11-21",
+      "url": "https://convenicheck.com/news/news_famima/136387/",
+      "deadline": "2026-09-21",
+      "reminded": true
+    },
+    {
+      "date": "2026-09-20",
+      "topic": "【続報・明日締切】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切、要メルマガ会員登録)",
+      "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
+      "release_date": "2026-11-21",
+      "url": "https://convenicheck.com/news/news_famima/136387/",
+      "deadline": "2026-09-21",
+      "reminded": true
+    },
+    {
+      "date": "2026-09-21",
+      "topic": "【続報・本日最終締切】ワンピ OP-18神の支配BOX予約 ファミマオンライン抽選(9/21 23:59締切、要メルマガ会員登録、受取11/28〜)",
+      "price": "定価5760→過去OP-17等の予約権は定価の3-4倍実績(参考値、本商品はまだ相場なし)",
+      "release_date": "2026-11-21",
+      "url": "https://convenicheck.com/news/news_famima/136387/",
+      "deadline": "2026-09-21",
+      "reminded": true
+    },
+    {
+      "date": "2026-09-21",
+      "topic": "【その他ジャンル・仕込み候補】一番くじ ワンピース～あにまる大集合！～ 11/14発売",
+      "price": "1回750円→相場未確定(A賞チョッパーのマルチスタンド、参考値なし)",
+      "release_date": "2026-11-14",
+      "reminded": false,
+      "url": "https://1kuji.com/products/onep105"
+    },
+    {
+      "date": "2026-09-22",
+      "topic": "ワンピ OP-18神の支配BOX Amazon招待リクエスト抽選(常時受付)",
+      "price": "5782円→相場未確定(11/21発売前、前弾OP-17は予約権が定価の3-4倍で取引された実績あり)",
+      "release_date": "2026-11-21",
+      "url": "https://www.inside-games.jp/article/2026/09/17/187890.html",
+      "reminded": true
+    },
+    {
+      "date": "2026-09-29",
+      "topic": "【その他ジャンル・仕込み候補】一番くじ hololive FLOW GLOW 11/13発売。hololive DEV_IS所属5人組VTuberグループ、描き下ろしメッセージ入りアクリルビジュアルボード等封入",
+      "price": "1回790円→相場未確定(発売前、参考値なし)",
+      "release_date": "2026-11-13",
+      "reminded": true,
+      "url": "https://1kuji.com/products/hololive-flowglow"
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "ポケ ハドウシーカー(MEGA拡張パック、11/27発売) BOX抽選。ポケモンセンターオンライン追加抽選11/6 16:00-11/10 16:59、ファミマオンライン11/9、TSUTAYA等11/8、ドンキ・三洋堂11/15",
+      "price": "定価6000→発売直後の買取予想10000-12000(弱気8000/強気16000、発売前の参考値)",
+      "release_date": "2026-11-27",
+      "url": "https://cardchusen.com/pokeka/hadou-seeker",
+      "deadline": "2026-11-15",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "ワンピ EB-05 ヒロインズエディション2 BOX 発売後相場(10/31発売)。バンダイカードショップ等18件の抽選が受付中",
+      "price": "定価5760→買取12000-14000(11/4時点、最高14000はシュリンク付き)",
+      "release_date": "2026-10-31",
+      "url": "https://pokeso.jp/tcg/onepiece/eb-05"
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "【締切間近】ワンピ OP-18神の支配 BOX抽選(ゲオ11/5 17:59、TSUTAYAトレカ府中駅前11/5 21:00、ホビーステーション各店11/5 23:59、JUMP SHOP各店11/7 23:59、店頭抽選は11/8まで)。発売日は11/21説と11/22説あり",
+      "price": "定価5760→相場未確定(直近EB-05は買取12000前後で約2倍、OP-17は買取9925で約1.7倍、利益4000-6000見込みの参考値)",
+      "release_date": "2026-11-21",
+      "url": "https://cardchusen.com/onepiece/op18-kami-no-shihai",
+      "deadline": "2026-11-08",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "[警戒済]ポケ 30th CELEBRATION カードセット(9種) 買取相場大幅下落",
+      "price": "発売日買取21000(定価10800)→11/4買取14000(-33%、最安11/2の13800)",
+      "release_date": "2026-10-16",
+      "url": "https://kaitori-homura.com/column/2026/10/26/pokemon-30th-celebration-card-set-buyback-price/"
+    },
+    {
+      "date": "2026-11-05",
+      "topic": "[警戒済]ロルカナ 大いなるアズライト 定価割れ。以前記録の発売日2026/10/31は誤りで実際は2025/10/31",
+      "price": "定価5280→買取2500前後/相場約4800(時期にずれあり)",
+      "url": "https://price-base.com/useful/azuritesea-box-market"
+    },
+    {
+      "date": "2026-11-07",
+      "topic": "【続報・本日締切】ワンピ OP-18 BOX抽選 JUMP SHOP各店11/7 23:59、店頭11/8まで／ポケ ハドウシーカー ポケセン追加抽選11/10 16:59",
+      "price": "OP-18定価5760→EB-05買取中央値11000(約1.9倍)参考値",
+      "release_date": "2026-11-21",
+      "url": "https://cardchusen.com/onepiece/op18-kami-no-shihai",
+      "deadline": "2026-11-10",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "【続報】ポケ ハドウシーカー ポケセン追加抽選 結果11/17、注文〆11/24",
+      "price": "定価6000→発売直後の買取予想10000-12000(参考値)",
+      "release_date": "2026-11-27",
+      "url": "https://www.pokemoncenter-online.com/9900000008482.html",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-12",
+      "topic": "【その他ジャンル・続報】一番くじ ワンピース〜あにまる大集合！〜 11/14発売、ラストワン賞=カルーのビッグぬいぐるみ",
+      "price": "1回750円→相場未確定(発売前)",
+      "release_date": "2026-11-14",
+      "url": "https://1kuji.com/products/onep105",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-20",
+      "topic": "【明日発売】ワンピ OP-18神の支配BOX 11/21発売(11/22・11/28表記も混在)",
+      "price": "定価5760→EB-05買取約12000(2倍)参考値",
+      "release_date": "2026-11-21",
+      "url": "https://gamewith.jp/gaming-pc/587442",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-20",
+      "topic": "【続報】ポケ ハドウシーカー ポケセン追加抽選当選者 注文〆11/24 16:59",
+      "price": "定価6000→発売直後買取予想10000-12000(参考値)",
+      "release_date": "2026-11-27",
+      "url": "https://www.pokemoncenter-online.com/9900000008482.html",
+      "deadline": "2026-11-24",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-24",
+      "topic": "【続報・本日締切】ポケ ハドウシーカー ポケセン追加抽選当選者 注文〆11/24 16:59",
+      "price": "定価6000→発売直後買取予想10000-12000(参考値)",
+      "release_date": "2026-11-27",
+      "url": "https://www.pokemoncenter-online.com/9900000008482.html",
+      "deadline": "2026-11-24",
+      "reminded": true
+    },
+    {
+      "date": "2026-11-25",
+      "topic": "【その他ジャンル】ゴジラ-0.0 ゴジラ体組織片(ゴジラ博 大阪11/26〜12/9、東京は品切れ)",
+      "price": "定価4400→フリマ8600-22222(18000成約例)",
+      "release_date": "2026-11-26",
+      "url": "https://eplus.jp/gozilla_minus/",
+      "reminded": false
+    },
+    {
+      "date": "2026-11-25",
+      "topic": "【仕込み】ポケ 30th CELEBRATION系 ポケセン12月頃追加抽選予定(日程未定)",
+      "price": "定価10800→買取14000(11/4時点)",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20260929",
+      "reminded": false
+    },
+    {
+      "date": "2026-11-26",
+      "topic": "【明日発売】ポケ ハドウシーカー(MEGA拡張パック)BOX 11/27発売",
+      "price": "定価6000→発売直後買取予想10000-12000(参考値)",
+      "release_date": "2026-11-27",
+      "url": "https://www.pokemoncenter-online.com/9900000008482.html",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "【締切間近】ポケ ポケセンオンライン 30周年記念商品の抽選販売(12/1〜12/7)",
+      "price": "30th CELEBRATIONカードセット 定価10800→買取14000(11/4時点)",
+      "deadline": "2026-12-07",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "[警戒済]ポケ ハドウシーカーBOX 発売日買取6500-7500(予想10000-12000から下振れ)",
+      "price": "定価6000→買取6500-7500",
+      "release_date": "2026-11-27",
+      "url": "https://premium.gamepedia.jp/hobby/?p=304914",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "【その他ジャンル・続報】ゴジラ-0.0 体組織片 大阪会場12/9まで",
+      "price": "定価4400→フリマ8600-22222(18000成約例)",
+      "deadline": "2026-12-09",
+      "url": "https://toy-people.com/jp/?p=116287",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "【その他ジャンル・仕込み】ボンボンドロップシール 公式ファンブック パーフェクトBOOK2(12/14発売、付録非売品シール)／ディズニー・サンリオ ミニ8枚セット12/5発売",
+      "price": "ファンブック定価2200、ミニ8枚セット定価4400→相場未確認(発売前後)",
+      "release_date": "2026-12-14",
+      "url": "https://premium.gamepedia.jp/hobby/?p=266224",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "【続報・明日締切】ポケ ポケセン30周年記念商品抽選(12/7まで)。FUTURISTIC BOX買取40000円〜(63000→-37%)",
+      "price": "30th FUTURISTIC BOX 買取40000(12/2)、カードセット定価10800→14000",
+      "deadline": "2026-12-07",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "【続報・本日締切】ポケ ポケセン30周年記念商品抽選(12/7まで) FUTURISTIC BOX定価27500→買取40000(12/2)",
+      "price": "定価27500→買取40000(12/2、10月中旬63000から-37%)",
+      "deadline": "2026-12-07",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "【明日発売】くじ 一番くじ 金色のガッシュ!! 12/12発売、ラストワン=バオウ・ザケルガ30cm",
+      "price": "1回900円→相場未確認",
+      "release_date": "2026-12-12",
+      "url": "https://www.famitsu.com/article/202608/83633",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "【その他ジャンル・仕込み】ちいかわぽけっと公式グッズ第5弾 12/19発売予定",
+      "price": "相場未確認",
+      "release_date": "2026-12-19",
+      "url": "https://premium.gamepedia.jp/hobby/genres/114/calendar?d=2026-12",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "【映画館】TOHOシネマズ アベンジャーズ/ドゥームズデイ ポップコーンボックス 12/17発売(数量限定)",
+      "price": "定価9300→相場未確認",
+      "release_date": "2026-12-17",
+      "url": "https://www.cinematoday.jp/page/A0009870",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "【ボンドロ】にじさんじ ボンボンドロップシール 全4種 12/17オンライン・12/18店頭",
+      "price": "相場未確認",
+      "release_date": "2026-12-17",
+      "url": "https://premium.gamepedia.jp/hobby/archives/313710",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "【くじ】一番くじ トイ・ストーリー 12/19・新テニスの王子様 12/24・エヴァ破 12月発売",
+      "price": "781/800/790円→相場未確認",
+      "release_date": "2026-12-19",
+      "url": "https://www.toy-people.com/jp/?p=115989",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "【映画館】TOHOシネマズ デューン砂の惑星PART3 IMAXフィルムプロジェクター ポップコーンボックス 12/18数量限定",
+      "price": "定価9300→相場未確認",
+      "release_date": "2026-12-18",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "【仕込み】ワンピ EB-06 EAST BLUE BOX 2027/1/30発売説",
+      "price": "定価約5760→相場未確定(EB-05買取12000参考)",
+      "release_date": "2027-01-30",
+      "url": "https://samuraiswordtokyo.com/zh-hans/blogs/news/japanese-tcg-release-calendar-january-2027",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "【くじ】一番くじ ワンピース IMPACT LOG 2027/1/9発売／ガンダムSEED 1/16",
+      "price": "790円→相場未確認",
+      "release_date": "2027-01-09",
+      "url": "https://dengekionline.com/article/202612/96144",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "【ちいかわ】セブン×ちいかわ 予約限定マグカップ 申込12/18まで",
+      "price": "相場未確認",
+      "deadline": "2026-12-18",
+      "url": "https://limo.media/articles/-/148163?page=1",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "【明日発売】TOHO アベンジャーズ ポップコーンボックス 12/17・にじさんじボンドロ 12/17",
+      "price": "定価9300→相場未確認",
+      "release_date": "2026-12-17",
+      "url": "https://www.cinematoday.jp/page/A0009870",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "【ワンピ・締切】プレミアムバンダイ 世界最強の戦士 抽選 12/16 23時",
+      "price": "相場未確認",
+      "deadline": "2026-12-16",
+      "url": "https://www.inside-games.jp/article/2026/12/12/192571.html",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "[警戒済]ワンピ OP-18神の支配BOX 海外小売中央値16999→6949(12/10)",
+      "price": "定価5760→参考6949",
+      "release_date": "2026-11-21",
+      "url": "https://samuraiswordtokyo.com/zh-hans/tcg-index/cards/one-piece-card-game-booster-pack-dominance-of-god-box-a35122",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "[警戒済]ポケ 30th FUTURISTIC BOX 買取63000→40000(12/2)",
+      "price": "定価27500→買取40000",
+      "url": "https://snkrdunk.com/articles/33089/",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "【くじ・仕込み】一番くじ ガンダムSEED FREEDOM 2027/1/16 ラストワン=ラクスMASTERLISE",
+      "price": "1回800円→相場未確認",
+      "release_date": "2027-01-16",
+      "url": "https://premium.gamepedia.jp/hobby/?p=309411",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "【明日発売】TOHO デューンPART3 IMAXプロジェクター ポップコーンボックス 12/18",
+      "price": "定価9300→相場未確認",
+      "release_date": "2026-12-18",
+      "url": "https://hypebeast.com/2026/12/dune-part-three-imax-popcorn-bucket-release-info",
+      "reminded": true
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "【続報】ポケセン30周年抽選 当選発表12/17・注文〆12/22 16:59／TOHOアベンジャーズ ポップコーンボックス 12/19以降一般購入・EC12/21",
+      "price": "FUTURISTIC BOX 定価27500→買取40000",
+      "deadline": "2026-12-22",
+      "url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+      "reminded": false
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "【明日発売・本日締切】ちいかわぽけっと第5弾12/19・一番くじトイストーリー12/19・セブンちいかわマグカップ申込12/18",
+      "price": "相場未確認",
+      "release_date": "2026-12-19",
+      "url": "https://dengekionline.com/article/202612/96456",
+      "reminded": true
+    }
+  ]
 }
