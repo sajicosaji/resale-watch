@@ -1,38 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-07-21",
-      "topic": "一番くじ ジョジョの奇妙な冒険 The Gathering of RIVALS（ローソン他、11月21日発売）",
-      "price": "850円→相場データ薄い。歴代ライバル7人(DIO・カーズ・ディアボロ等)集結の豪華ラインナップで人気集中の可能性（推測ベース）",
-      "release_date": "2026-11-21",
-      "reminded": true,
-      "url": "https://1kuji.com/products/jojo_26"
-    },
-    {
-      "date": "2026-07-30",
-      "topic": "【続報】一番くじ ジョジョの奇妙な冒険 The Gathering of RIVALS（ローソン他）ラストワン賞判明：ディエゴ・ブランドー MASTERLISE",
-      "price": "850円→同系統MASTERLISEフィギュアの買取実績2,400〜3,600円（ディアボロ・カーズの実例、DIOやディアボロより知名度が下がるため確度中程度）",
-      "release_date": "2026-11-21",
-      "reminded": true,
-      "url": "https://1kuji.com/products/jojo_26"
-    },
-    {
-      "date": "2026-07-30",
-      "topic": "【続報】一番くじ ヱヴァンゲリヲン新劇場版：破（セブン-イレブン他、12月5日発売決定）ラストワン賞：エヴァ2号機フィギュア",
-      "price": "790円→前作「序」ラストワン(初号機)のヤフオク落札実績は約3,400円（2026-09-30）、買取最高4,500円。従来記載の14,500円は過大の可能性が高く、期待値は下方修正（参考値）",
-      "release_date": "2026-12-05",
-      "reminded": true,
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2125654.html"
-    },
-    {
-      "date": "2026-07-31",
-      "topic": "一番くじ ドラゴンボール Fantastic Adventure 3（ファミリーマート他、11月28日発売）",
-      "price": "800円→ラストワン賞は孫悟空＆ブルマ フィギュア（初対面シーン）、A賞は牛魔王の車フィギュア。ドラゴンボール系ラストワン賞の過去実績は120日平均15,505円（Yahoo!オークション、シリーズ全体の平均値・推測ベース）",
-      "release_date": "2026-11-28",
-      "reminded": true,
-      "url": "https://1kuji.com/products/db_fa3"
-    },
-    {
       "date": "2026-08-26",
       "topic": "一番くじ 僕のヒーローアカデミア -彼女たちの物語-（ファミリーマート他想定、ラストワン賞：トガヒミコMASTERLISE）",
       "price": "850円→同シリーズ緑谷出久MASTERLISEの買取実績7,500〜10,500円が参考値。トガヒミコは単体フィギュアでも買取19,800〜20,202円の実績があり歴代ラストワンの中でも高水準が期待できる（推測ベース）",
@@ -58,6 +26,15 @@
       "reminded": false,
       "followup_checked": false,
       "url": "https://1kuji.com/products/db_do"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "🎯厳選ピック 一番くじ ワンピース IMPACT LOG（ローソン他）ラストワン賞：ONE PIECE THE GIGANT NAME（約45cm）",
+      "price": "790円→前回D賞だった同造形の買取2.2〜2.4万円・ヤフオク落札2.6〜2.7万円（情報源によりばらつき、参考値）",
+      "release_date": "2027-01-09",
+      "reminded": false,
+      "followup_checked": false,
+      "url": "https://x.com/1kuji_onepiece/status/2095353636432040323"
     }
   ]
 }
