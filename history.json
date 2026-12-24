@@ -367,6 +367,15 @@
    "price": "890円→相場未確認",
    "release_date": "2027-01-09",
    "reminded": false
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "【続報】ポケ 楽天ブックス MEGAシリーズ抽選 当選者購入期間12/25 10:00〜12/29 23:59",
+   "price": "30th CELEBRATIONカードセット 定価10800→買取14000(11/4)／ハドウシーカー 定価6000→買取6500-7500",
+   "release_date": "2026-12-25",
+   "url": "https://www.famitsu.com/article/202612/97100",
+   "deadline": "2026-12-29",
+   "reminded": true
   }
  ]
 }
